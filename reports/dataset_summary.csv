@@ -1,0 +1,3 @@
+Dataset Split,MRI Images,Segmentation Masks
+Training,3933,3933
+Testing,860,860

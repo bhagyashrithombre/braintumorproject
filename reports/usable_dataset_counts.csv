@@ -1,0 +1,7 @@
+tumor_type,split,Total_MRI_Images,Matched_Masks,Usable_Images
+glioma,test,254,254,254
+glioma,train,1147,1147,1147
+meningioma,test,306,306,306
+meningioma,train,1329,1329,1329
+pituitary,test,300,300,300
+pituitary,train,1457,1457,1457
