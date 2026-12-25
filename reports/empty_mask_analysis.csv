@@ -1,0 +1,10 @@
+dataset_split,tumor_label,empty_masks,total_masks,empty_percentage
+test,glioma,0,254,0.0
+test,meningioma,0,306,0.0
+test,pituitary,0,300,0.0
+train,glioma,0,918,0.0
+train,meningioma,0,1063,0.0
+train,pituitary,0,1165,0.0
+validation,glioma,0,229,0.0
+validation,meningioma,0,266,0.0
+validation,pituitary,0,292,0.0

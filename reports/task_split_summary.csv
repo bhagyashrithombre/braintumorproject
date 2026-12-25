@@ -1,4 +1,4 @@
-task,split,Record_Count
+task,split,Total_Records
 classification,test,1000
 classification,train,5000
 segmentation,test,1720

@@ -1,0 +1,4 @@
+tumor_label,test,train,validation
+glioma,254,918,229
+meningioma,306,1063,266
+pituitary,300,1165,292

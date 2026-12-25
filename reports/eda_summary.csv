@@ -1,0 +1,9 @@
+Metric,Value
+Total Samples,4793.0
+Training Samples,3146.0
+Validation Samples,787.0
+Test Samples,860.0
+Tumor Categories,3.0
+Empty Masks,0.0
+Average MRI Intensity,0.183
+Average Tumor Area (%),1.8843

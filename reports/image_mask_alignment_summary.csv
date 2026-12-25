@@ -1,0 +1,8 @@
+Metric,Count
+Total image-mask pairs,4793
+Pairs with existing files,4793
+Pairs with missing files,0
+Pairs with matching dimensions,4793
+Pairs with mismatched dimensions,0
+Total masks inspected,4793
+Empty masks,0
